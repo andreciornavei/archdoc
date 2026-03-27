@@ -1,0 +1,27 @@
+graph LR
+    subgraph ADR["Estrutura do ADR"]
+        direction TB
+        T[Titulo e Contexto] --> S[Status]
+        S --> D[Decisao]
+        D --> C[Consequencias]
+        C --> A[Alternativas Consideradas]
+    end
+
+    subgraph Ciclo["Ciclo de Vida"]
+        direction TB
+        P[Proposto] --> AC[Aceito]
+        AC --> SU[Substituido]
+        P --> RE[Rejeitado]
+    end
+
+    ADR --> Ciclo
+
+    style T fill:#DBEAFE,color:#1D4ED8,stroke:#3B82F6
+    style S fill:#FEF3C7,color:#92400E,stroke:#F59E0B
+    style D fill:#F0FDF4,color:#166534,stroke:#16A34A
+    style C fill:#FEE2E2,color:#991B1B,stroke:#EF4444
+    style A fill:#F1F5F9,color:#475569,stroke:#94A3B8
+    style P fill:#DBEAFE,color:#1D4ED8,stroke:#3B82F6
+    style AC fill:#F0FDF4,color:#166534,stroke:#16A34A
+    style SU fill:#FEF3C7,color:#92400E,stroke:#F59E0B
+    style RE fill:#FEE2E2,color:#991B1B,stroke:#EF4444

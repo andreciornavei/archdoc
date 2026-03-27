@@ -1,0 +1,20 @@
+graph TD
+    A[Sistema Principal] -->|REST API| B[Servico de Autenticacao]
+    A -->|Eventos| C[Message Broker]
+    C -->|Publica| D[Servico de Notificacoes]
+    C -->|Publica| E[Servico de Auditoria]
+    B -->|JWT| F[API Gateway]
+    F -->|Roteia| A
+    A -->|CRUD| G[(Banco de Dados)]
+    D -->|Email/SMS| H[Provedor Externo]
+    E -->|Logs| I[(Data Lake)]
+
+    style A fill:#4F46E5,color:#fff,stroke:#3730A3
+    style B fill:#3B82F6,color:#fff,stroke:#2563EB
+    style C fill:#F59E0B,color:#fff,stroke:#D97706
+    style D fill:#10B981,color:#fff,stroke:#059669
+    style E fill:#10B981,color:#fff,stroke:#059669
+    style F fill:#6366F1,color:#fff,stroke:#4F46E5
+    style G fill:#64748B,color:#fff,stroke:#475569
+    style H fill:#94A3B8,color:#fff,stroke:#64748B
+    style I fill:#64748B,color:#fff,stroke:#475569

@@ -1,0 +1,23 @@
+flowchart TD
+    A[Requisito Identificado] --> B{Impacto Arquitetural?}
+    B -->|Sim| C[Criar ADR]
+    B -->|Nao| D[Documentar no Backlog]
+    C --> E[Levantar Alternativas]
+    E --> F[Avaliar Trade-offs]
+    F --> G{Consenso?}
+    G -->|Sim| H[Registrar Decisao]
+    G -->|Nao| I[Escalar para Comite]
+    I --> F
+    H --> J[Implementar]
+    D --> J
+
+    style A fill:#DBEAFE,color:#1D4ED8,stroke:#3B82F6
+    style B fill:#FEF3C7,color:#92400E,stroke:#F59E0B
+    style C fill:#F0FDF4,color:#166534,stroke:#16A34A
+    style D fill:#F1F5F9,color:#475569,stroke:#94A3B8
+    style E fill:#DBEAFE,color:#1D4ED8,stroke:#3B82F6
+    style F fill:#DBEAFE,color:#1D4ED8,stroke:#3B82F6
+    style G fill:#FEF3C7,color:#92400E,stroke:#F59E0B
+    style H fill:#F0FDF4,color:#166534,stroke:#16A34A
+    style I fill:#FEE2E2,color:#991B1B,stroke:#EF4444
+    style J fill:#F0FDF4,color:#166534,stroke:#16A34A
